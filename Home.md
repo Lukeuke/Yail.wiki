@@ -1,13 +1,13 @@
 Welcome to the Yail wiki!
 
 ## Know-how
-Yail file:
+Yail file extension:
 
 ```<name>.yail```
 
 **Every yail source file must start with its package name**
 
-```
+```go
 package <fileName>
 ```
 
