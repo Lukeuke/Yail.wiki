@@ -5,5 +5,3 @@ There are a few data types:
 - double
 - char
 - string
-- array
-- dictionary
