@@ -19,3 +19,36 @@ p.z = 2;
 
 print(p.z);
 ```
+
+1. Struct initialization fields
+```js
+package main
+
+pub struct Point {
+    var x i32;
+    var z i32;
+    var y i32;
+}
+
+var p = new Point() {
+    y = 2;
+};
+
+print(p.y); // 2
+```
+
+2. Default field values
+
+```js
+package main
+
+pub struct Point {
+    var x i32;
+    var z i32;
+    var y i32 = 3;
+}
+
+var p = new Point();
+
+print(p.y); // 3
+```
