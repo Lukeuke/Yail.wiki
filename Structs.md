@@ -1,3 +1,5 @@
+## Home
+
 ```csharp
 package test
 
@@ -20,7 +22,7 @@ p.z = 2;
 print(p.z);
 ```
 
-1. Struct initialization fields
+## Struct initialization fields
 ```js
 package main
 
@@ -37,7 +39,7 @@ var p = new Point() {
 print(p.y); // 2
 ```
 
-2. Default field values
+## Default field values
 
 ```js
 package main
